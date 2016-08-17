@@ -5,5 +5,7 @@ Testons l'utilité de **Git** pour le versionnage de texte. Pourra-t-on voir dir
 
 * Réponse au prochaine épisode
 
+Voilà nous sommes de retour
+
 Cathy
 
